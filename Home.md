@@ -47,7 +47,7 @@ ABOUT JSHARP Advantages:-
 =======================
  1) It  is    mainly    used    in  Remote webpages / Terminal WebService, Enterprise,  mobility,etc.
 
- 2) It   is  an  interactive   or  friendly  Technology.
+ 2) It   is  an  interactive   or  friendly  P.L.
   
  
  3) IT  is    also  used    for   secure    purpose    ,  so  it   is  said  to  be  secure  ProgrammingLanguage  when  used   with WDBAJ$.
@@ -65,7 +65,7 @@ ABOUT JSHARP Advantages:-
 
 10) It has good attractive syntax.
 
-this remoteserver server can be run easily and saves time and cost.
+this remoteserver can be run easily and saves time and cost.
 
 11) It allows multiple submits on server page without any framework.
 
